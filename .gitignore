@@ -1,0 +1,11 @@
+# Secretul de sesiune WhatsApp — NU se publica niciodata!
+# contine cheile de criptare ale contului tau (echivalentul unui "login" permanent)
+auth/
+store.json
+# Agenda ta de contacte (numere de telefon) — tine-o local
+contacte.txt
+# Dependente
+node_modules/
+# Fisiere temporare
+*.log
+.DS_Store
